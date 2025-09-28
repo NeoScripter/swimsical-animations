@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <title>Document</title>
+        <link
+            rel="stylesheet"
+            href="styles.css"
+        />
+
+        <script
+            src="index.js"
+            defer
+        ></script>
+        <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+    </head>
+    <body>
+        <style>
+            .emojiWrapper {
+                display: flex;
+                justify-content: space-evenly;
+                height: 120px;
+                font-size: 2rem;
+            }
+            .emojiParent {
+                position: relative;
+                overflow: clip;
+                width: var(--size);
+            }
+            @keyframes drop {
+                from {
+                    transform: translateY(-100px);
+                }
+                to {
+                    transform: translateY(200px);
+                }
+            }
+            .emoji {
+                animation: drop var(--duration) linear;
+                transform: translateY(-100px);
+                width: var(--size);
+                height: var(--size);
+                position: absolute;
+                top: 0;
+            }
+        </style>
+        <main>
+            <div class="emojiWrapper"></div>
+            <img
+                class="avatar"
+                src="002.png"
+                alt="user avatar"
+            />
+            <h1>Someone Bought You A Coffee!</h1>
+        </main>
+    </body>
+</html>
