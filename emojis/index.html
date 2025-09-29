@@ -25,25 +25,19 @@
                 justify-content: space-evenly;
                 height: 120px;
                 font-size: 2rem;
-            }
-            .emojiParent {
-                position: relative;
                 overflow: clip;
-                width: var(--size);
             }
             @keyframes drop {
                 from {
-                    transform: translateY(-100px);
+                    transform: translateX(-50%) translateY(-100%);
                 }
                 to {
-                    transform: translateY(200px);
+                    transform: translateX(-50%) translateY(120px);
                 }
             }
             .emoji {
-                animation: drop var(--duration) linear;
+                animation: drop var(--animation-duration) linear forwards;
                 transform: translateY(-100px);
-                width: var(--size);
-                height: var(--size);
                 position: absolute;
                 top: 0;
             }
